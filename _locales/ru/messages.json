@@ -1,0 +1,205 @@
+{
+  "extName": {
+    "message": "Gemini Chat Tokens & Limits"
+  },
+  "extDesc": {
+    "message": "Неофициальное. Токены и расход лимита по каждому чату Gemini, лимиты 5 часов и неделя из данных Google."
+  },
+  "label5h": {
+    "message": "5ч"
+  },
+  "labelWeek": {
+    "message": "Нед"
+  },
+  "ctxTitle": {
+    "message": "Контекст ~$ARG1$ / $ARG2$ · $ARG3$%",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "tipCtx": {
+    "message": "Чат: ~$ARG1$, черновик: ~$ARG2$.\nОценка по тексту на странице: не видит вложения, картинки, инструкции Gem, thinking и не подгруженную историю.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "tipCtxWindow": {
+    "message": "Окно контекста (клик — сменить). AI Plus = 128k"
+  },
+  "tipRefresh": {
+    "message": "Обновить лимиты сейчас"
+  },
+  "tipCollapse": {
+    "message": "Свернуть / развернуть"
+  },
+  "tipUsageLink": {
+    "message": "Открыть страницу лимитов Google"
+  },
+  "resetLine": {
+    "message": "сброс $ARG1$ · $ARG2$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "fmtLeftDays": {
+    "message": "$ARG1$д $ARG2$ч",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "fmtLeftHours": {
+    "message": "$ARG1$ч $ARG2$м",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "agoJustNow": {
+    "message": "только что"
+  },
+  "agoMinutes": {
+    "message": "$ARG1$ мин назад",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "agoHours": {
+    "message": "$ARG1$ ч назад",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "alert": {
+    "message": "Лимит исчерпан"
+  },
+  "alertUntil": {
+    "message": "Лимит исчерпан до $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "alertWeek": {
+    "message": "Недельный лимит исчерпан"
+  },
+  "alertWeekUntil": {
+    "message": "Недельный лимит исчерпан до $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "tipVx": {
+    "message": "VxUbXb: статус $ARG1$, блокировок $ARG2$, функций $ARG3$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "chatNone": {
+    "message": "Чат: новый / не открыт"
+  },
+  "chatLine": {
+    "message": "Этот чат: $ARG1$ окна · $ARG2$ недели · $ARG3$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "tipChat": {
+    "message": "Оценка токенов: вход ~$ARG1$, выход ~$ARG2$.\n% = прирост лимита Google между замерами, поделённый между чатами, где были ходы.\nТочно, когда активен один чат; расход с других устройств может попасть сюда.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusAgo": {
+    "message": "лимиты: $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusLoading": {
+    "message": "обновляю лимиты…"
+  },
+  "errNoUsageData": {
+    "message": "нет данных в /usage"
+  },
+  "fmtLeftMinutes": {
+    "message": "$ARG1$м",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "turnsOne": {
+    "message": "$ARG1$ ход",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "turnsOther": {
+    "message": "$ARG1$ ход.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  }
+}

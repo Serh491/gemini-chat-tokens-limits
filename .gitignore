@@ -1,0 +1,15 @@
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+
+# Release archives (attach them to GitHub Releases, do not commit)
+*.zip
+
+# Private notes
+HANDOFF*.md
+STATE.md

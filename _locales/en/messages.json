@@ -1,0 +1,209 @@
+{
+  "extName": {
+    "message": "Gemini Chat Tokens & Limits",
+    "description": "Extension name"
+  },
+  "extDesc": {
+    "message": "Unofficial. Estimated tokens and limit spending per Gemini chat, plus 5-hour and weekly usage limits from Google's own data.",
+    "description": "Store/description"
+  },
+  "label5h": {
+    "message": "5h"
+  },
+  "labelWeek": {
+    "message": "Wk"
+  },
+  "ctxTitle": {
+    "message": "Context ~$ARG1$ / $ARG2$ · $ARG3$%",
+    "description": "$1 total tokens, $2 window, $3 percent",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "tipCtx": {
+    "message": "Chat: ~$ARG1$, draft: ~$ARG2$.\nEstimated from page text: does not see attachments, images, Gem instructions, thinking or history that has not loaded.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "tipCtxWindow": {
+    "message": "Context window (click to change). AI Plus = 128k"
+  },
+  "tipRefresh": {
+    "message": "Refresh limits now"
+  },
+  "tipCollapse": {
+    "message": "Collapse / expand"
+  },
+  "tipUsageLink": {
+    "message": "Open Google's usage limits page"
+  },
+  "resetLine": {
+    "message": "resets $ARG1$ · $ARG2$",
+    "description": "$1 clock, $2 time left",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "fmtLeftDays": {
+    "message": "$ARG1$d $ARG2$h",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "fmtLeftHours": {
+    "message": "$ARG1$h $ARG2$m",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "agoJustNow": {
+    "message": "just now"
+  },
+  "agoMinutes": {
+    "message": "$ARG1$ min ago",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "agoHours": {
+    "message": "$ARG1$ h ago",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "alert": {
+    "message": "Limit reached"
+  },
+  "alertUntil": {
+    "message": "Limit reached until $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "alertWeek": {
+    "message": "Weekly limit reached"
+  },
+  "alertWeekUntil": {
+    "message": "Weekly limit reached until $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "tipVx": {
+    "message": "VxUbXb: status $ARG1$, blocks $ARG2$, features $ARG3$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "chatNone": {
+    "message": "Chat: new / not open"
+  },
+  "chatLine": {
+    "message": "This chat: $ARG1$ of 5h · $ARG2$ of week · $ARG3$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "tipChat": {
+    "message": "Token estimate: in ~$ARG1$, out ~$ARG2$.\n% = growth of Google's limit between measurements, split across chats that had turns.\nAccurate when one chat is active; usage from other devices may land here.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusAgo": {
+    "message": "limits: $ARG1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusLoading": {
+    "message": "loading limits…"
+  },
+  "errNoUsageData": {
+    "message": "no data in /usage"
+  },
+  "fmtLeftMinutes": {
+    "message": "$ARG1$m",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "turnsOne": {
+    "message": "$ARG1$ turn",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "turnsOther": {
+    "message": "$ARG1$ turns",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  }
+}
