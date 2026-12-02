@@ -99,6 +99,13 @@ The extension uses internal, undocumented parts of the Gemini web app. Use it at
 
 Bug reports are welcome in [Issues](../../issues). Please include your browser version, the Gemini interface language and any errors from DevTools → Console.
 
+## Credits
+
+Built by [Serh491](https://github.com/Serh491) with AI coding agents:
+
+- **Google Gemini in Antigravity** wrote the extension code (prototype and v2).
+- **Claude (Anthropic)** reviewed it, added the English/Russian localization, security hardening and multi-account support, and prepared the documentation and release.
+
 ## License
 
 [MIT](LICENSE)
